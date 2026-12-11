@@ -17,7 +17,7 @@ Open `books.js`, find `prototype-is-not-product` and replace `pothiUrl: ''` with
 
 ## Add future books
 
-Copy a book object in `window.BOOKS`, set a unique URL-safe `id`, title, subtitle, description and theme, and add its cover to `assets/`. Set `status: 'coming-soon'` until the book is actually published. Once live, set `status: 'published'`, insert the relevant Kindle and paperback ASINs and Pothi URL. Leave missing ASINs blank; unavailable formats are hidden. `overrides` can replace URLs or disable a format using `false` (e.g. `overrides: { UK: { paperback: false } }`). Only publish links that you have tested. The second book is deliberately marked coming soon.
+Copy a book object in `window.BOOKS`, set a unique URL-safe `id`, title, subtitle, description and theme, and add its cover to `assets/`. Set `status: 'coming-soon'` until the book is actually published. Once live, set `status: 'published'`, insert the relevant Kindle and paperback ASINs and Pothi URL. Leave missing ASINs blank; unavailable formats are hidden. `overrides` can replace URLs or disable a format using `false` (e.g. `overrides: { UK: { paperback: false } }`). Only publish links that you have tested.
 
 ## Marketplace maintenance
 
@@ -31,6 +31,7 @@ After deployment, replace the example host and repository below with your actual
 - First book, India: `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/?market=IN#prototype-is-not-product`
 - First book, US: `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/?market=US#prototype-is-not-product`
 - Second book: `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/#code-is-no-longer-the-skill`
+- Third book: `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/#a-degree-is-not-a-career`
 
 Create a memorable short link using your preferred URL shortener after testing the destination. For paid Instagram campaigns consider using the actual HTTPS Pages URL (or a branded custom domain) rather than an opaque shortener; verify Meta's destination checks. Use the short URL in your bio and spoken/offline promotions. Keep it permanent and change links in this repository, not the ads. Optional `utm_source`, `utm_medium`, `utm_campaign` parameters can distinguish campaigns if analytics is added later; they do not measure purchases by themselves. No tracking is implemented. Retailer purchase conversion cannot be inferred from page visits.
 

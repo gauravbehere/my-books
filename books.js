@@ -7,8 +7,10 @@ window.BOOKS = [
     subtitle: 'The New Role of Product Development in the Age of AI',
     cover: 'assets/prototype-is-not-product.webp',
     status: 'published',
+    audience: 'For Organization Leaders',
     theme: 'Product development · Technology leadership',
-    description: 'AI has made building a prototype easier than ever. But production-ready software demands more than a convincing demo. Discover practical ways for product, engineering, UX and leadership teams to rebuild trust, align expectations and deliver dependable products.',
+    description: 'AI has made building a convincing demo effortless—creating a dangerous gap between fast prototypes and production-ready software. When stakeholders mistake a demo for a shippable product, timelines slip, quality erodes and trust breaks down across teams.',
+    whyRead: 'Read this to bridge the prototype-to-production gap across product, engineering, UX and leadership. Gain practical ways to align expectations early, evaluate AI-assisted builds honestly and establish the engineering discipline needed to ship dependable products.',
     kindleAsin: 'B0HSJGBS5B',
     paperbackAsin: 'B0HSK3D1QT',
     // Paste the exact public Pothi product URL after approval. Leave empty until then.
@@ -21,10 +23,30 @@ window.BOOKS = [
     title: 'Code Is No Longer the Skill',
     subtitle: 'The Future of Software Engineers in the Age of AI',
     cover: 'assets/code-is-no-longer-the-skill.webp',
-    status: 'coming-soon',
+    status: 'published',
+    audience: 'For Developers',
     theme: 'Engineering careers · Professional development',
-    description: 'When everyone can generate code, what makes a great software engineer? Explore judgement, systems thinking, verification and the skills that matter in an AI-native world.',
-    kindleAsin: '', paperbackAsin: '', pothiUrl: '', overrides: {}
+    description: 'When anyone—or any coding agent—can generate syntax in seconds, writing code is no longer what makes a great software engineer. Relying on generated output without deep understanding creates an illusion of expertise that fails when requirements shift or systems break.',
+    whyRead: 'Read this to stay relevant, credible and accountable in an AI-native engineering team. Built around realistic workplace scenarios, the SHIFT framework, a Verification Contract, eight toolkit templates and a 90-day development programme to sharpen systems thinking, judgement and independent verification.',
+    kindleAsin: 'B0HTY368LS',
+    paperbackAsin: 'B0HVBV2G6F',
+    pothiUrl: '',
+    overrides: {}
+  },
+  {
+    id: 'a-degree-is-not-a-career',
+    title: 'A Degree Is Not a Career',
+    subtitle: 'Becoming an Industry-Ready Software Engineer in the Age of AI',
+    cover: 'assets/a-degree-is-not-a-career.jpg',
+    status: 'published',
+    audience: 'For Computer Science Students',
+    theme: 'Engineering students · Career readiness',
+    description: 'Entry-level software roles are evolving rapidly, and a computer science degree or generic AI-generated college project is no longer enough to stand out. Employers increasingly look for evidence of practical capability and engineering judgement rather than memorised syntax.',
+    whyRead: 'Read this to turn your degree into a lasting software career. Packed with fifteen practical frameworks, project exercises and a year-by-year roadmap, it helps students and fresh graduates strengthen fundamentals, use AI without losing ownership, turn college projects into engineering case studies and prepare for interviews that test real understanding.',
+    kindleAsin: 'B0HTWH64BH',
+    paperbackAsin: 'B0HVBRKCVJ',
+    pothiUrl: '',
+    overrides: {}
   }
 ];
 // Standard Amazon detail URLs are constructed from ASINs, not verified listings.
