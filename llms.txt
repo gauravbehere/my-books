@@ -1,0 +1,33 @@
+# Books by Gaurav Behere
+
+Official book catalog for Gaurav Behere — software architect, AI practitioner, and technology educator.
+
+- Canonical URL: https://gauravbehere.github.io/my-books/
+- YouTube: https://www.youtube.com/@coderashwithgaurav
+- LinkedIn: https://www.linkedin.com/in/gauravbehere/
+
+## Books
+
+### 1. Prototype Is Not Product: The New Role of Product Development in the Age of AI
+- URL: https://gauravbehere.github.io/my-books/#prototype-is-not-product
+- Audience: Organization leaders, product professionals, engineers, architects, technology leaders, and decision-makers
+- Formats: Kindle (405 pages, English, ASIN B0HSJGBS5B) · Paperback (296 pages, English, ASIN B0HSK3D1QT)
+- Summary: Draws on 16+ years of software engineering, architecture, innovation, and technical leadership across 17 chapters and an illustrative enterprise case study to address production readiness, architecture, security, data governance, AI productivity, and a new operating model.
+- Amazon US Kindle: https://www.amazon.com/dp/B0HSJGBS5B
+- Amazon US Paperback: https://www.amazon.com/dp/B0HSK3D1QT
+
+### 2. Code Is No Longer the Skill: The Future of Software Engineers in the Age of AI
+- URL: https://gauravbehere.github.io/my-books/#code-is-no-longer-the-skill
+- Audience: Students, developers, architects, and engineering leaders
+- Formats: Kindle (126 pages, English, ASIN B0HTY368LS) · Paperback (126 pages, English, ASIN B0HVBV2G6F)
+- Summary: 15 chapters built around realistic workplace scenarios, the SHIFT framework, 8 practical templates, a Verification Contract, a professional self-assessment framework, and a 90-day career development roadmap for becoming an AI-native software engineer.
+- Amazon US Kindle: https://www.amazon.com/dp/B0HTY368LS
+- Amazon US Paperback: https://www.amazon.com/dp/B0HVBV2G6F
+
+### 3. A Degree Is Not a Career: Becoming an Industry-Ready Software Engineer in the Age of AI
+- URL: https://gauravbehere.github.io/my-books/#a-degree-is-not-a-career
+- Audience: Computer science students and fresh graduates
+- Formats: Kindle (90 pages, English, ASIN B0HTWH64BH) · Paperback (90 pages, English, ASIN B0HVBRKCVJ)
+- Summary: Includes 15 practical frameworks, project exercises, and a year-by-year roadmap covering programming fundamentals, engineering judgement, AI-powered projects, engineering case studies, portfolios, and interview preparation.
+- Amazon US Kindle: https://www.amazon.com/dp/B0HTWH64BH
+- Amazon US Paperback: https://www.amazon.com/dp/B0HVBRKCVJ

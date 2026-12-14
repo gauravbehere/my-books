@@ -6,6 +6,7 @@ window.BOOKS = [
     title: 'Prototype Is Not Product',
     subtitle: 'The New Role of Product Development in the Age of AI',
     cover: 'assets/prototype-is-not-product.webp',
+    coverWidth: 800,
     status: 'published',
     audience: 'For Organization Leaders',
     theme: 'Product development · Technology leadership',

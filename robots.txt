@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gauravbehere.github.io/my-books/sitemap.xml

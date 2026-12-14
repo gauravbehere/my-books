@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gauravbehere.github.io/my-books/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gauravbehere.github.io/my-books/assets/prototype-is-not-product.webp</image:loc>
+      <image:title>Prototype Is Not Product by Gaurav Behere</image:title>
+      <image:caption>Cover of Prototype Is Not Product: The New Role of Product Development in the Age of AI by Gaurav Behere</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravbehere.github.io/my-books/assets/code-is-no-longer-the-skill.webp</image:loc>
+      <image:title>Code Is No Longer the Skill by Gaurav Behere</image:title>
+      <image:caption>Cover of Code Is No Longer the Skill: The Future of Software Engineers in the Age of AI by Gaurav Behere</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravbehere.github.io/my-books/assets/a-degree-is-not-a-career.jpg</image:loc>
+      <image:title>A Degree Is Not a Career by Gaurav Behere</image:title>
+      <image:caption>Cover of A Degree Is Not a Career: Becoming an Industry-Ready Software Engineer in the Age of AI by Gaurav Behere</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravbehere.github.io/my-books/assets/gaurav-behere.jpg</image:loc>
+      <image:title>Gaurav Behere</image:title>
+      <image:caption>Gaurav Behere, Software Architect, AI Practitioner and Technology Educator</image:caption>
+    </image:image>
+  </url>
+</urlset>
